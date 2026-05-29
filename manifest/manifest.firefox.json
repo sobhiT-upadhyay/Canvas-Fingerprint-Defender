@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Canvas Fingerprint Defender",
+  "version": "2.0.0",
+  "description": "Advanced anti-fingerprinting browser extension.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "esobhitupadhyay@gmail.com.com"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    "core/inject/*.js"
+  ]
+}
